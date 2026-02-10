@@ -42,7 +42,8 @@ This repository is ready to be pushed to GitHub.
 3. **Environment Variables**
    In Amplify Console → App Settings → Environment Variables, add:
    - Key: `VITE_GEMINI_API_KEY`
-   - Value: `AIzaSyDdxXfEAors_bFQMgyRo3EX6jyLGQppAV4`
+   - Value: `[Your Gemini API Key]`
+   - ⚠️ Get your key from: https://makersuite.google.com/app/apikey
    - ⚠️ Keep this secure and never commit to repository
 
 4. **Deploy**

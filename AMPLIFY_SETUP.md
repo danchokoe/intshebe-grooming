@@ -46,9 +46,10 @@ Click **Next**
 2. Click **"Add environment variable"**
 3. Add:
    - **Key**: `VITE_GEMINI_API_KEY`
-   - **Value**: `AIzaSyDdxXfEAors_bFQMgyRo3EX6jyLGQppAV4`
+   - **Value**: `[Your Gemini API Key from Google AI Studio]`
 
-⚠️ **Important**: This key is NOT in the repository for security reasons.
+⚠️ **Important**: Get your API key from https://makersuite.google.com/app/apikey
+⚠️ **Security**: Never commit API keys to the repository.
 
 ### 6. Review and Deploy
 1. Review all settings
