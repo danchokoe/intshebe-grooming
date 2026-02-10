@@ -1,0 +1,44 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                  INTSHEBE GROOMING - IMAGE SETUP                 ║
+╚══════════════════════════════════════════════════════════════════╝
+
+Please save your product images in the 'public' folder with these names:
+
+📁 public/
+  ├── logo.png (or logo.jpg)          ← Circular Intshebe logo
+  ├── team.png (or team.jpg)          ← Team illustration (6 members)
+  └── product-butter.jpg              ← Beard butter tin photos
+
+═══════════════════════════════════════════════════════════════════
+
+IMAGES YOU PROVIDED:
+
+1. LOGO (for preloader):
+   - The circular logo with two faces
+   - "Beauty lies in the eyes of the beholder" text
+   - Save as: public/logo.png or public/logo.jpg
+
+2. TEAM (for team section):
+   - Illustration with 6 team members
+   - Simmie, Francis, Nobuhle, Samukele, Sbongeleni, Lwethu
+   - Save as: public/team.png or public/team.jpg
+
+3. PRODUCT (for shop section):
+   - Photos of the beard butter tin
+   - Black tin with circular logo on lid
+   - Multiple angles provided
+   - Save as: public/product-butter.jpg
+
+═══════════════════════════════════════════════════════════════════
+
+QUICK START:
+
+1. Save the 3 images you provided to the public folder
+2. Run: npm run dev
+3. Visit: http://localhost:3000
+4. Click Settings icon to configure payment gateways
+5. Test the checkout flow!
+
+═══════════════════════════════════════════════════════════════════
+
+For detailed instructions, see: SETUP_IMAGES.md
